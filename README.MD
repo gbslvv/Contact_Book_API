@@ -38,7 +38,7 @@ The goal of this project was to gain hands-on experience building a functional b
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com//Contact_Book_API.git
+git clone https://github.com/gbslvv/Contact_Book_API.git
 cd Contact_Book_API
 ```
 
